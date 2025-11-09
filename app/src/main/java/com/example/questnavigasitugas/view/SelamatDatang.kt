@@ -41,6 +41,10 @@ fun HalamanSelamatDatang(navController: NavHostController) {
                 contentDescription = "Logo",
                 modifier = Modifier.size(600.dp)
             )
+            Spacer(modifier = Modifier.height(12.dp))
+
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            }
         }
     }
 }
