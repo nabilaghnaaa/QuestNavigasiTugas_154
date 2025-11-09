@@ -56,6 +56,19 @@ fun HalamanSelamatDatang(navController: NavHostController) {
                 fontSize = 16.sp,
                 color = colorResource(R.color.text_secondary)
             )
+
+            Spacer(modifier = Modifier.height(40.dp))
+
+            Button(
+                onClick = { navController.navigate(Navigasi.ListPeserta.name) },
+                colors = ButtonDefaults.buttonColors(containerColor = colorResource(R.color.button_primary)),
+                shape = MaterialTheme.shapes.medium,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(48.dp)
+            ) {
+                Text(stringResource(R.string.masuk), color = colorResource(R.color.white))
+            }
         }
     }
 }
