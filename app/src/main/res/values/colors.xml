@@ -9,10 +9,10 @@
     <color name="white">#FFFFFFFF</color>
 
     <!-- Warna custom proyek -->
-    <color name="background_light">#FFECD7FC</color>
-    <color name="background_light2">#FFEBD7FC</color>
-    <color name="text_primary">#FF42217E</color>
-    <color name="button_primary">#FF673AB7</color>
-    <color name="text_secondary">#FF20275B</color>
-    <color name="text_name">#FF012885</color>
+    <color name="background_light">#D59AF0</color>
+    <color name="background_light2">#DFA1E7</color>
+    <color name="text_primary">#00006A</color>
+    <color name="button_primary">#E3453FF4</color>
+    <color name="text_secondary">#5D0243</color>
+    <color name="text_name">#620360</color>
 </resources>
