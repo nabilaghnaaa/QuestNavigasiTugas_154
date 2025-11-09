@@ -21,5 +21,11 @@
     <string name="data_berhasil_disimpan">Data Berhasil Disimpan</string>
     <string name="ok">OK</string>
 
+    <!-- Data contoh -->
+    <string name="peserta1_nama">Gibran Fathoni</string>
+    <string name="peserta1_jk">Laki - Laki</string>
+    <string name="peserta1_status">Kawin</string>
+    <string name="peserta1_alamat">Sleman</string>
+
 
 </resources>
