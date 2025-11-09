@@ -7,4 +7,14 @@
     <string name="nim">2022012345</string>
     <string name="masuk">Masuk</string>
 
+    <!-- Halaman List Peserta -->
+    <string name="listdaftarpeserta">List Daftar Peserta</string>
+    <string name="namalengkap">Nama Lengkap</string>
+    <string name="jeniskelamin">Jenis Kelamin</string>
+    <string name="statusperkawinan">Status Perkawinan</string>
+    <string name="alamat">Alamat</string>
+    <string name="beranda">Beranda</string>
+    <string name="formulir">Formulir</string>
+
+
 </resources>
