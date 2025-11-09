@@ -27,5 +27,10 @@
     <string name="peserta1_status">Kawin</string>
     <string name="peserta1_alamat">Sleman</string>
 
+    <string name="peserta2_nama">Aprilia Kurnianti</string>
+    <string name="peserta2_jk">Perempuan</string>
+    <string name="peserta2_status">Lajang</string>
+    <string name="peserta2_alamat">Bantul</string>
+
 
 </resources>
