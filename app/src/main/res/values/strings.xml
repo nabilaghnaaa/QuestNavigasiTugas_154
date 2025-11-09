@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">QuestNavigasiTugas</string>
+
+    <!-- Halaman Selamat Datang -->
+    <string name="selamatdatang">Selamat Datang</string>
+    <string name="nama">Regina Nabila</string>
+    <string name="nim">2022012345</string>
+    <string name="masuk">Masuk</string>
+
 </resources>
