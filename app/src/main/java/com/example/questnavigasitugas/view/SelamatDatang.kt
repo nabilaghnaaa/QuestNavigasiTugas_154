@@ -34,6 +34,13 @@ fun HalamanSelamatDatang(navController: NavHostController) {
                 color = colorResource(R.color.text_primary),
                 fontWeight = FontWeight.Medium
             )
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Image(
+                painter = painterResource(id = R.drawable.bubu),
+                contentDescription = "Logo",
+                modifier = Modifier.size(600.dp)
+            )
         }
     }
 }
