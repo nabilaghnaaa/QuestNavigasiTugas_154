@@ -27,6 +27,13 @@ fun HalamanSelamatDatang(navController: NavHostController) {
                 .padding(horizontal = 24.dp),
             verticalArrangement = Arrangement.Center,
             horizontalAlignment = Alignment.CenterHorizontally
-        ) {}
+        ) {
+            Text(
+                text = stringResource(R.string.selamatdatang),
+                fontSize = 25.sp,
+                color = colorResource(R.color.text_primary),
+                fontWeight = FontWeight.Medium
+            )
+        }
     }
 }
