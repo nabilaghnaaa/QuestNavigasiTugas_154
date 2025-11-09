@@ -45,6 +45,17 @@ fun HalamanSelamatDatang(navController: NavHostController) {
 
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
             }
+            Text(
+                text = stringResource(R.string.nama),
+                fontSize = 20.sp,
+                color = colorResource(R.color.text_name),
+                fontWeight = FontWeight.Bold
+            )
+            Text(
+                text = stringResource(R.string.nim),
+                fontSize = 16.sp,
+                color = colorResource(R.color.text_secondary)
+            )
         }
     }
 }
