@@ -20,5 +20,13 @@ fun HalamanSelamatDatang(navController: NavHostController) {
     Surface(
         modifier = Modifier.fillMaxSize(),
         color = colorResource(R.color.background_light)
-    ) {}
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(horizontal = 24.dp),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {}
+    }
 }
